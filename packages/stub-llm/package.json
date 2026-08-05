@@ -12,6 +12,9 @@
     "test": "vitest run",
     "typecheck": "tsc --noEmit"
   },
+  "dependencies": {
+    "@library/shared": "workspace:*"
+  },
   "devDependencies": {
     "typescript": "^6.0.3",
     "vitest": "^4.1.10"

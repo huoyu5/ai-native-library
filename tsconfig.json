@@ -5,6 +5,7 @@
     { "path": "./packages/domain" },
     { "path": "./packages/shared" },
     { "path": "./packages/stub-llm" },
+    { "path": "./packages/orchestration" },
     { "path": "./apps/server" },
     { "path": "./apps/web" }
   ]

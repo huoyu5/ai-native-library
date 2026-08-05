@@ -1,0 +1,29 @@
+{
+  "name": "@library/orchestration",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "main": "./index.ts",
+  "types": "./index.ts",
+  "exports": {
+    ".": "./index.ts"
+  },
+  "scripts": {
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "demo": "tsx scripts/demo-orchestration.ts"
+  },
+  "dependencies": {
+    "@library/domain": "workspace:*",
+    "@library/shared": "workspace:*"
+  },
+  "devDependencies": {
+    "@library/stub-llm": "workspace:*",
+    "@types/better-sqlite3": "^9.6.0",
+    "@types/node": "^26.1.2",
+    "better-sqlite3": "^13.0.3",
+    "tsx": "^4.23.7",
+    "typescript": "^6.0.3",
+    "vitest": "^4.1.10"
+  }
+}

@@ -7,6 +7,18 @@ export { borrow } from "./lib/borrow";
 export { returnCopy } from "./lib/return";
 export { registerCatalogRecord, registerCopy, registerPatron } from "./lib/register";
 export { seedDevData } from "./lib/seeds";
+export { recordAuditEvent } from "./lib/audit";
+export {
+  findCatalogRecords,
+  findPatrons,
+  getCatalogRecord,
+  getCopyByBarcode,
+  getPatron,
+} from "./lib/resolve";
+export type {
+  FindCatalogRecordsQuery,
+  FindPatronsQuery,
+} from "./lib/resolve";
 
 // The domain vocabulary: entity shapes, command inputs and the command
 // result union, so consumers can name what the entry point hands them.
