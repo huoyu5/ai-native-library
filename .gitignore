@@ -8,3 +8,6 @@ coverage/
 *.sqlite
 *.log
 .DS_Store
+
+# Sisyphus run-continuation bookkeeping (transient hook state)
+.sisyphus/

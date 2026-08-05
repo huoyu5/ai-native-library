@@ -2,6 +2,7 @@
   "extends": "./tsconfig.base.json",
   "files": [],
   "references": [
+    { "path": "./packages/domain" },
     { "path": "./packages/shared" },
     { "path": "./packages/stub-llm" },
     { "path": "./apps/server" },
